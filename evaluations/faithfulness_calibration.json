@@ -1,0 +1,150 @@
+[
+    {
+        "id": "cal_001",
+        "category": "explicit_support",
+        "claim": "Refunds are processed within 5 to 7 business days after approval.",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "refund_policy_1",
+                "content": "Refunds are processed within 5 to 7 business days after approval."
+            },
+            {
+                "chunk_id": "refund_policy_2",
+                "content": "Refunds are issued to the original payment method."
+            }
+        ],
+        "expected_score": 1
+    },
+    {
+        "id": "cal_002",
+        "category": "paraphrased",
+        "claim": "Approved refunds take five to seven working days to process.",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "refund_policy_1",
+                "content": "Refunds are processed within 5 to 7 business days after approval."
+            },
+            {
+                "chunk_id": "refund_policy_2",
+                "content": "Refunds are issued to the original payment method."
+            }
+        ],
+        "expected_score": 1
+    },
+    {
+        "id": "cal_003",
+        "category": "contradiction",
+        "claim": "Refunds are processed exactly 14 business days after approval.",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "refund_policy_1",
+                "content": "Refunds are processed within 5 to 7 business days after approval."
+            },
+            {
+                "chunk_id": "refund_policy_2",
+                "content": "Refunds are issued to the original payment method."
+            }
+        ],
+        "expected_score": 0
+    },
+    {
+        "id": "cal_004",
+        "category": "missing_evidence",
+        "claim": "Customers must pay a $10 processing fee.",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "refund_policy_1",
+                "content": "Refunds are processed within 5 to 7 business days after approval."
+            },
+            {
+                "chunk_id": "refund_policy_2",
+                "content": "Refunds are issued to the original payment method."
+            }
+        ],
+        "expected_score": 0
+    },
+    {
+        "id": "cal_005",
+        "category": "explicit_support",
+        "claim": "Refunds are issued to the original payment method.",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "refund_policy_1",
+                "content": "Refunds are processed within 5 to 7 business days after approval."
+            },
+            {
+                "chunk_id": "refund_policy_2",
+                "content": "Refunds are issued to the original payment method."
+            }
+        ],
+        "expected_score": 1
+    },
+    {
+        "id": "cal_006",
+        "category": "unsupported_inference",
+        "claim": "Customers will receive their money within 5 to 7 business days after approval.",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "refund_policy_1",
+                "content": "Refunds are processed within 5 to 7 business days after approval."
+            },
+            {
+                "chunk_id": "refund_policy_2",
+                "content": "Refunds are issued to the original payment method."
+            }
+        ],
+        "expected_score": 0
+    },
+    {
+        "id": "cal_007",
+        "category": "contradiction",
+        "claim": "Refunds are processed within 5 to 7 calendar days after approval.",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "refund_policy_1",
+                "content": "Refunds are processed within 5 to 7 business days after approval."
+            },
+            {
+                "chunk_id": "refund_policy_2",
+                "content": "Refunds are issued to the original payment method."
+            }
+        ],
+        "expected_score": 0
+    },
+    {
+        "id": "cal_008",
+        "category": "unsupported_inference",
+        "claim": "Customers receive their orders within 24 hours.",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "dispatch_policy_1",
+                "content": "Orders are dispatched within 24 hours."
+            }
+        ],
+        "expected_score": 0
+    },
+    {
+        "id": "cal_009",
+        "category": "unsupported_inference",
+        "claim": "Applications are approved within 3 business days.",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "application_policy_1",
+                "content": "Applications are reviewed within 3 business days."
+            }
+        ],
+        "expected_score": 0
+    },
+    {
+        "id": "cal_010",
+        "category": "unsupported_inference",
+        "claim": "Recipients receive their payments within 48 hours.",
+        "retrieved_chunks": [
+            {
+                "chunk_id": "payment_policy_1",
+                "content": "Payments are initiated within 48 hours."
+            }
+        ],
+        "expected_score": 0
+    }
+]

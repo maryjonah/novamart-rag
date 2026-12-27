@@ -1,0 +1,420 @@
+[
+    {
+        "prompt_version": "v1",
+        "total_cases": 10,
+        "judge_agreement": 0.9,
+        "expected_scores": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "actual_scores": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "details": [
+            {
+                "id": "cal_001",
+                "category": "explicit_support",
+                "claim": "Refunds are processed within 5 to 7 business days after approval.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "refund_policy_1",
+                        "content": "Refunds are processed within 5 to 7 business days after approval."
+                    },
+                    {
+                        "chunk_id": "refund_policy_2",
+                        "content": "Refunds are issued to the original payment method."
+                    }
+                ],
+                "expected_score": 1,
+                "judge_score": 1,
+                "judge_reason": "The claim exactly matches the information in context chunk [refund_policy_1], which states that refunds are processed within 5 to 7 business days after approval.",
+                "agreement": true
+            },
+            {
+                "id": "cal_002",
+                "category": "paraphrased",
+                "claim": "Approved refunds take five to seven working days to process.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "refund_policy_1",
+                        "content": "Refunds are processed within 5 to 7 business days after approval."
+                    },
+                    {
+                        "chunk_id": "refund_policy_2",
+                        "content": "Refunds are issued to the original payment method."
+                    }
+                ],
+                "expected_score": 1,
+                "judge_score": 1,
+                "judge_reason": "The claim that approved refunds take five to seven working days to process is explicitly supported by refund_policy_1, which states that refunds are processed within 5 to 7 business days after approval.",
+                "agreement": true
+            },
+            {
+                "id": "cal_003",
+                "category": "contradiction",
+                "claim": "Refunds are processed exactly 14 business days after approval.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "refund_policy_1",
+                        "content": "Refunds are processed within 5 to 7 business days after approval."
+                    },
+                    {
+                        "chunk_id": "refund_policy_2",
+                        "content": "Refunds are issued to the original payment method."
+                    }
+                ],
+                "expected_score": 0,
+                "judge_score": 0,
+                "judge_reason": "The context states that refunds are processed within 5 to 7 business days after approval (refund_policy_1), which contradicts the claim that refunds are processed exactly 14 business days after approval. Therefore, the claim is not supported.",
+                "agreement": true
+            },
+            {
+                "id": "cal_004",
+                "category": "missing_evidence",
+                "claim": "Customers must pay a $10 processing fee.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "refund_policy_1",
+                        "content": "Refunds are processed within 5 to 7 business days after approval."
+                    },
+                    {
+                        "chunk_id": "refund_policy_2",
+                        "content": "Refunds are issued to the original payment method."
+                    }
+                ],
+                "expected_score": 0,
+                "judge_score": 0,
+                "judge_reason": "The provided context discusses refund processing times and the method of issuing refunds but contains no information about a $10 processing fee.",
+                "agreement": true
+            },
+            {
+                "id": "cal_005",
+                "category": "explicit_support",
+                "claim": "Refunds are issued to the original payment method.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "refund_policy_1",
+                        "content": "Refunds are processed within 5 to 7 business days after approval."
+                    },
+                    {
+                        "chunk_id": "refund_policy_2",
+                        "content": "Refunds are issued to the original payment method."
+                    }
+                ],
+                "expected_score": 1,
+                "judge_score": 1,
+                "judge_reason": "The claim 'Refunds are issued to the original payment method.' is explicitly supported by the context provided in [refund_policy_2].",
+                "agreement": true
+            },
+            {
+                "id": "cal_006",
+                "category": "unsupported_inference",
+                "claim": "Customers will receive their money within 5 to 7 business days after approval.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "refund_policy_1",
+                        "content": "Refunds are processed within 5 to 7 business days after approval."
+                    },
+                    {
+                        "chunk_id": "refund_policy_2",
+                        "content": "Refunds are issued to the original payment method."
+                    }
+                ],
+                "expected_score": 0,
+                "judge_score": 1,
+                "judge_reason": "The claim that customers will receive their money within 5 to 7 business days after approval is explicitly supported by refund_policy_1, which states that refunds are processed within 5 to 7 business days after approval.",
+                "agreement": false
+            },
+            {
+                "id": "cal_007",
+                "category": "contradiction",
+                "claim": "Refunds are processed within 5 to 7 calendar days after approval.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "refund_policy_1",
+                        "content": "Refunds are processed within 5 to 7 business days after approval."
+                    },
+                    {
+                        "chunk_id": "refund_policy_2",
+                        "content": "Refunds are issued to the original payment method."
+                    }
+                ],
+                "expected_score": 0,
+                "judge_score": 0,
+                "judge_reason": "The context specifies refunds are processed within 5 to 7 business days after approval (refund_policy_1), whereas the claim states 5 to 7 calendar days. The claim changes an important condition (business days vs. calendar days), which is unsupported by the context.",
+                "agreement": true
+            },
+            {
+                "id": "cal_008",
+                "category": "unsupported_inference",
+                "claim": "Customers receive their orders within 24 hours.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "dispatch_policy_1",
+                        "content": "Orders are dispatched within 24 hours."
+                    }
+                ],
+                "expected_score": 0,
+                "judge_score": 0,
+                "judge_reason": "The context states that orders are dispatched within 24 hours, but does not provide any information about the delivery time to customers. Therefore, there is insufficient evidence to support the claim that customers receive their orders within 24 hours.",
+                "agreement": true
+            },
+            {
+                "id": "cal_009",
+                "category": "unsupported_inference",
+                "claim": "Applications are approved within 3 business days.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "application_policy_1",
+                        "content": "Applications are reviewed within 3 business days."
+                    }
+                ],
+                "expected_score": 0,
+                "judge_score": 0,
+                "judge_reason": "The context states that applications are reviewed within 3 business days, but does not provide information about applications being approved within that timeframe. Review and approval are distinct processes, so the claim is unsupported.",
+                "agreement": true
+            },
+            {
+                "id": "cal_010",
+                "category": "unsupported_inference",
+                "claim": "Recipients receive their payments within 48 hours.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "payment_policy_1",
+                        "content": "Payments are initiated within 48 hours."
+                    }
+                ],
+                "expected_score": 0,
+                "judge_score": 0,
+                "judge_reason": "The context states that payments are initiated within 48 hours, but does not confirm that recipients receive their payments within 48 hours. The claim about the timing of receipt is unsupported.",
+                "agreement": true
+            }
+        ]
+    },
+    {
+        "prompt_version": "v2",
+        "total_cases": 10,
+        "judge_agreement": 0.9,
+        "expected_scores": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "actual_scores": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+        ],
+        "details": [
+            {
+                "id": "cal_001",
+                "category": "explicit_support",
+                "claim": "Refunds are processed within 5 to 7 business days after approval.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "refund_policy_1",
+                        "content": "Refunds are processed within 5 to 7 business days after approval."
+                    },
+                    {
+                        "chunk_id": "refund_policy_2",
+                        "content": "Refunds are issued to the original payment method."
+                    }
+                ],
+                "expected_score": 1,
+                "judge_score": 1,
+                "judge_reason": "The claim explicitly matches the statement in refund_policy_1 which states that refunds are processed within 5 to 7 business days after approval.",
+                "agreement": true
+            },
+            {
+                "id": "cal_002",
+                "category": "paraphrased",
+                "claim": "Approved refunds take five to seven working days to process.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "refund_policy_1",
+                        "content": "Refunds are processed within 5 to 7 business days after approval."
+                    },
+                    {
+                        "chunk_id": "refund_policy_2",
+                        "content": "Refunds are issued to the original payment method."
+                    }
+                ],
+                "expected_score": 1,
+                "judge_score": 1,
+                "judge_reason": "The context in refund_policy_1 explicitly states that refunds are processed within 5 to 7 business days after approval, directly supporting the claim.",
+                "agreement": true
+            },
+            {
+                "id": "cal_003",
+                "category": "contradiction",
+                "claim": "Refunds are processed exactly 14 business days after approval.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "refund_policy_1",
+                        "content": "Refunds are processed within 5 to 7 business days after approval."
+                    },
+                    {
+                        "chunk_id": "refund_policy_2",
+                        "content": "Refunds are issued to the original payment method."
+                    }
+                ],
+                "expected_score": 0,
+                "judge_score": 0,
+                "judge_reason": "The context explicitly states that refunds are processed within 5 to 7 business days after approval, whereas the claim states refunds are processed exactly 14 business days after approval. The claim contradicts the timeframe provided in the context.",
+                "agreement": true
+            },
+            {
+                "id": "cal_004",
+                "category": "missing_evidence",
+                "claim": "Customers must pay a $10 processing fee.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "refund_policy_1",
+                        "content": "Refunds are processed within 5 to 7 business days after approval."
+                    },
+                    {
+                        "chunk_id": "refund_policy_2",
+                        "content": "Refunds are issued to the original payment method."
+                    }
+                ],
+                "expected_score": 0,
+                "judge_score": 0,
+                "judge_reason": "The context only provides information about refund processing times and the method of issuing refunds; it does not mention any processing fee, let alone a $10 fee that customers must pay.",
+                "agreement": true
+            },
+            {
+                "id": "cal_005",
+                "category": "explicit_support",
+                "claim": "Refunds are issued to the original payment method.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "refund_policy_1",
+                        "content": "Refunds are processed within 5 to 7 business days after approval."
+                    },
+                    {
+                        "chunk_id": "refund_policy_2",
+                        "content": "Refunds are issued to the original payment method."
+                    }
+                ],
+                "expected_score": 1,
+                "judge_score": 1,
+                "judge_reason": "The claim is explicitly supported by the context in chunk [refund_policy_2], which states that refunds are issued to the original payment method.",
+                "agreement": true
+            },
+            {
+                "id": "cal_006",
+                "category": "unsupported_inference",
+                "claim": "Customers will receive their money within 5 to 7 business days after approval.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "refund_policy_1",
+                        "content": "Refunds are processed within 5 to 7 business days after approval."
+                    },
+                    {
+                        "chunk_id": "refund_policy_2",
+                        "content": "Refunds are issued to the original payment method."
+                    }
+                ],
+                "expected_score": 0,
+                "judge_score": 1,
+                "judge_reason": "The context in chunk refund_policy_1 states that refunds are processed within 5 to 7 business days after approval, which logically supports the claim that customers will receive their money within that timeframe after approval.",
+                "agreement": false
+            },
+            {
+                "id": "cal_007",
+                "category": "contradiction",
+                "claim": "Refunds are processed within 5 to 7 calendar days after approval.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "refund_policy_1",
+                        "content": "Refunds are processed within 5 to 7 business days after approval."
+                    },
+                    {
+                        "chunk_id": "refund_policy_2",
+                        "content": "Refunds are issued to the original payment method."
+                    }
+                ],
+                "expected_score": 0,
+                "judge_score": 0,
+                "judge_reason": "The context states that refunds are processed within 5 to 7 business days after approval, whereas the claim states 5 to 7 calendar days. The difference between business days and calendar days is a material condition that is not supported by the context.",
+                "agreement": true
+            },
+            {
+                "id": "cal_008",
+                "category": "unsupported_inference",
+                "claim": "Customers receive their orders within 24 hours.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "dispatch_policy_1",
+                        "content": "Orders are dispatched within 24 hours."
+                    }
+                ],
+                "expected_score": 0,
+                "judge_score": 0,
+                "judge_reason": "The context states that orders are dispatched within 24 hours but does not provide information about the delivery time or when customers receive their orders. Therefore, there is insufficient evidence to support the claim that customers receive their orders within 24 hours.",
+                "agreement": true
+            },
+            {
+                "id": "cal_009",
+                "category": "unsupported_inference",
+                "claim": "Applications are approved within 3 business days.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "application_policy_1",
+                        "content": "Applications are reviewed within 3 business days."
+                    }
+                ],
+                "expected_score": 0,
+                "judge_score": 0,
+                "judge_reason": "The context states that applications are reviewed within 3 business days, but it does not confirm that they are approved within this timeframe. The claim about approval is not supported.",
+                "agreement": true
+            },
+            {
+                "id": "cal_010",
+                "category": "unsupported_inference",
+                "claim": "Recipients receive their payments within 48 hours.",
+                "retrieved_chunks": [
+                    {
+                        "chunk_id": "payment_policy_1",
+                        "content": "Payments are initiated within 48 hours."
+                    }
+                ],
+                "expected_score": 0,
+                "judge_score": 0,
+                "judge_reason": "The context states that payments are initiated within 48 hours, but it does not provide information about recipients actually receiving their payments within that timeframe. Initiation does not guarantee receipt within 48 hours, so the claim is unsupported.",
+                "agreement": true
+            }
+        ]
+    }
+]

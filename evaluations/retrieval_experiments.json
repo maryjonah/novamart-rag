@@ -1,0 +1,1290 @@
+[
+    {
+        "embedding_strategy": "baseline",
+        "summary": {
+            "top_k": 3,
+            "evaluated_cases": 16,
+            "mean_precision": 0.3958333333333333,
+            "mean_recall": 0.9166666666666666,
+            "hit_rate": 0.9375,
+            "mrr": 0.8958333333333334
+        },
+        "details": [
+            {
+                "id": "eval_001",
+                "question": "What are the details on refunds?",
+                "category": "multi_chunk",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "refund_policy_1",
+                    "refund_policy_2",
+                    "refund_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_2",
+                    "refund_policy_1",
+                    "return_policy_1"
+                ],
+                "precision": 0.6666666666666666,
+                "recall": 0.6666666666666666,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_002",
+                "question": "I would like to provide a new bank account to receive the refund amount. Is this allowed?",
+                "category": "paraphrased",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "refund_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_2",
+                    "refund_policy_3",
+                    "refund_policy_1"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_003",
+                "question": "How long does standard delivery take?",
+                "category": "direct",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "shipping_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_1",
+                    "shipping_policy_2",
+                    "return_policy_1"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_004",
+                "question": "When will I get my money back?",
+                "category": "paraphrased",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "refund_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_1",
+                    "refund_policy_2",
+                    "return_policy_1"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_006",
+                "question": "It has been exactly 30 days since my item was delivered. Is it too late to return it?",
+                "category": "boundary",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "return_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_1",
+                    "shipping_policy_1",
+                    "shipping_policy_2"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_009",
+                "question": "I have received an incorrect item. Am I eligible for a refund of the original shipping fees?",
+                "category": "boundary",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "refund_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_3",
+                    "refund_policy_2",
+                    "shipping_policy_3"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_010",
+                "question": "I purchased a customised item for my partner, but our relationship has ended. Can I return the item for a refund under these cirumstances?",
+                "category": "boundary",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "return_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_2",
+                    "return_policy_1",
+                    "return_policy_3"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 0.3333333333333333
+            },
+            {
+                "id": "eval_011",
+                "question": "Is international shipping available",
+                "category": "direct",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "shipping_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_4",
+                    "shipping_policy_3",
+                    "refund_policy_3"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_012",
+                "question": "How long does express delivery take?",
+                "category": "direct",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "shipping_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_2",
+                    "shipping_policy_1",
+                    "return_policy_1"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_013",
+                "question": "Do customers need to provide proof of purchase when returning a product?",
+                "category": "direct",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "return_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_4",
+                    "return_policy_1",
+                    "return_policy_2"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_014",
+                "question": "I live outside the country. Can you send my order to me?",
+                "category": "paraphrased",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "shipping_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_4",
+                    "shipping_policy_3",
+                    "refund_policy_3"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_015",
+                "question": "I've thrown away the box my item came in. Can I still send it back?",
+                "category": "paraphrased",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "return_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_3",
+                    "shipping_policy_4",
+                    "refund_policy_2"
+                ],
+                "precision": 0.0,
+                "recall": 0.0,
+                "hit": 0,
+                "reciprocal_rank": 0.0
+            },
+            {
+                "id": "eval_016",
+                "question": "How many days do I have to return a product, and how long will my refund take after apporval?",
+                "category": "multi_chunk",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "return_policy_1",
+                    "refund_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_1",
+                    "refund_policy_1",
+                    "refund_policy_2"
+                ],
+                "precision": 0.6666666666666666,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_017",
+                "question": "Does my product need to be unused and in its original packaging, and do I need to present a receipt?",
+                "category": "multi_chunk",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "return_policy_2",
+                    "return_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_2",
+                    "return_policy_4",
+                    "return_policy_1"
+                ],
+                "precision": 0.6666666666666666,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_018",
+                "question": "What are the differences in delivery times between standard and express shipping?",
+                "category": "multi_chunk",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "shipping_policy_1",
+                    "shipping_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_2",
+                    "shipping_policy_1",
+                    "shipping_policy_3"
+                ],
+                "precision": 0.6666666666666666,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_020",
+                "question": "My order costs exactly $100. Do I qualify for free standard shipping?",
+                "category": "boundary",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "shipping_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_3",
+                    "refund_policy_3",
+                    "shipping_policy_4"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            }
+        ]
+    },
+    {
+        "embedding_strategy": "baseline",
+        "summary": {
+            "top_k": 5,
+            "evaluated_cases": 16,
+            "mean_precision": 0.2625,
+            "mean_recall": 1.0,
+            "hit_rate": 1,
+            "mrr": 0.9083333333333333
+        },
+        "details": [
+            {
+                "id": "eval_001",
+                "question": "What are the details on refunds?",
+                "category": "multi_chunk",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "refund_policy_1",
+                    "refund_policy_2",
+                    "refund_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_2",
+                    "refund_policy_1",
+                    "return_policy_1",
+                    "refund_policy_3",
+                    "return_policy_4"
+                ],
+                "precision": 0.6,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_002",
+                "question": "I would like to provide a new bank account to receive the refund amount. Is this allowed?",
+                "category": "paraphrased",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "refund_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_2",
+                    "refund_policy_3",
+                    "refund_policy_1",
+                    "return_policy_4",
+                    "return_policy_3"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_003",
+                "question": "How long does standard delivery take?",
+                "category": "direct",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "shipping_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_1",
+                    "shipping_policy_2",
+                    "return_policy_1",
+                    "refund_policy_1",
+                    "shipping_policy_3"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_004",
+                "question": "When will I get my money back?",
+                "category": "paraphrased",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "refund_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_1",
+                    "refund_policy_2",
+                    "return_policy_1",
+                    "return_policy_3",
+                    "refund_policy_3"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_006",
+                "question": "It has been exactly 30 days since my item was delivered. Is it too late to return it?",
+                "category": "boundary",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "return_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_1",
+                    "shipping_policy_1",
+                    "shipping_policy_2",
+                    "refund_policy_1",
+                    "refund_policy_3"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_009",
+                "question": "I have received an incorrect item. Am I eligible for a refund of the original shipping fees?",
+                "category": "boundary",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "refund_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_3",
+                    "refund_policy_2",
+                    "shipping_policy_3",
+                    "refund_policy_1",
+                    "return_policy_3"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_010",
+                "question": "I purchased a customised item for my partner, but our relationship has ended. Can I return the item for a refund under these cirumstances?",
+                "category": "boundary",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "return_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_2",
+                    "return_policy_1",
+                    "return_policy_3",
+                    "refund_policy_1",
+                    "refund_policy_3"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 0.3333333333333333
+            },
+            {
+                "id": "eval_011",
+                "question": "Is international shipping available",
+                "category": "direct",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "shipping_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_4",
+                    "shipping_policy_3",
+                    "refund_policy_3",
+                    "shipping_policy_2",
+                    "shipping_policy_1"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_012",
+                "question": "How long does express delivery take?",
+                "category": "direct",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "shipping_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_2",
+                    "shipping_policy_1",
+                    "return_policy_1",
+                    "refund_policy_1",
+                    "shipping_policy_4"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_013",
+                "question": "Do customers need to provide proof of purchase when returning a product?",
+                "category": "direct",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "return_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_4",
+                    "return_policy_1",
+                    "return_policy_2",
+                    "return_policy_3",
+                    "refund_policy_2"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_014",
+                "question": "I live outside the country. Can you send my order to me?",
+                "category": "paraphrased",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "shipping_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_4",
+                    "shipping_policy_3",
+                    "refund_policy_3",
+                    "return_policy_1",
+                    "shipping_policy_1"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_015",
+                "question": "I've thrown away the box my item came in. Can I still send it back?",
+                "category": "paraphrased",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "return_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_3",
+                    "shipping_policy_4",
+                    "refund_policy_2",
+                    "return_policy_1",
+                    "return_policy_2"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 0.2
+            },
+            {
+                "id": "eval_016",
+                "question": "How many days do I have to return a product, and how long will my refund take after apporval?",
+                "category": "multi_chunk",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "return_policy_1",
+                    "refund_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_1",
+                    "refund_policy_1",
+                    "refund_policy_2",
+                    "return_policy_3",
+                    "shipping_policy_1"
+                ],
+                "precision": 0.4,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_017",
+                "question": "Does my product need to be unused and in its original packaging, and do I need to present a receipt?",
+                "category": "multi_chunk",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "return_policy_2",
+                    "return_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_2",
+                    "return_policy_4",
+                    "return_policy_1",
+                    "return_policy_3",
+                    "refund_policy_3"
+                ],
+                "precision": 0.4,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_018",
+                "question": "What are the differences in delivery times between standard and express shipping?",
+                "category": "multi_chunk",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "shipping_policy_1",
+                    "shipping_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_2",
+                    "shipping_policy_1",
+                    "shipping_policy_3",
+                    "refund_policy_3",
+                    "return_policy_1"
+                ],
+                "precision": 0.4,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_020",
+                "question": "My order costs exactly $100. Do I qualify for free standard shipping?",
+                "category": "boundary",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "shipping_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_3",
+                    "refund_policy_3",
+                    "shipping_policy_4",
+                    "shipping_policy_1",
+                    "shipping_policy_2"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            }
+        ]
+    },
+    {
+        "embedding_strategy": "contextual",
+        "summary": {
+            "top_k": 3,
+            "evaluated_cases": 16,
+            "mean_precision": 0.41666666666666663,
+            "mean_recall": 0.9375,
+            "hit_rate": 0.9375,
+            "mrr": 0.8958333333333334
+        },
+        "details": [
+            {
+                "id": "eval_001",
+                "question": "What are the details on refunds?",
+                "category": "multi_chunk",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "refund_policy_1",
+                    "refund_policy_2",
+                    "refund_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_2",
+                    "refund_policy_1",
+                    "refund_policy_3"
+                ],
+                "precision": 1.0,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_002",
+                "question": "I would like to provide a new bank account to receive the refund amount. Is this allowed?",
+                "category": "paraphrased",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "refund_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_2",
+                    "return_policy_4",
+                    "refund_policy_3"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_003",
+                "question": "How long does standard delivery take?",
+                "category": "direct",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "shipping_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_1",
+                    "shipping_policy_2",
+                    "return_policy_1"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_004",
+                "question": "When will I get my money back?",
+                "category": "paraphrased",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "refund_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_1",
+                    "return_policy_1",
+                    "refund_policy_2"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_006",
+                "question": "It has been exactly 30 days since my item was delivered. Is it too late to return it?",
+                "category": "boundary",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "return_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_1",
+                    "shipping_policy_1",
+                    "shipping_policy_2"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_009",
+                "question": "I have received an incorrect item. Am I eligible for a refund of the original shipping fees?",
+                "category": "boundary",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "refund_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_3",
+                    "refund_policy_2",
+                    "shipping_policy_3"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_010",
+                "question": "I purchased a customised item for my partner, but our relationship has ended. Can I return the item for a refund under these cirumstances?",
+                "category": "boundary",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "return_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_2",
+                    "return_policy_1",
+                    "refund_policy_3"
+                ],
+                "precision": 0.0,
+                "recall": 0.0,
+                "hit": 0,
+                "reciprocal_rank": 0.0
+            },
+            {
+                "id": "eval_011",
+                "question": "Is international shipping available",
+                "category": "direct",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "shipping_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_4",
+                    "shipping_policy_3",
+                    "shipping_policy_2"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_012",
+                "question": "How long does express delivery take?",
+                "category": "direct",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "shipping_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_2",
+                    "shipping_policy_1",
+                    "return_policy_1"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_013",
+                "question": "Do customers need to provide proof of purchase when returning a product?",
+                "category": "direct",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "return_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_4",
+                    "return_policy_2",
+                    "return_policy_1"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_014",
+                "question": "I live outside the country. Can you send my order to me?",
+                "category": "paraphrased",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "shipping_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_4",
+                    "shipping_policy_3",
+                    "shipping_policy_1"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_015",
+                "question": "I've thrown away the box my item came in. Can I still send it back?",
+                "category": "paraphrased",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "return_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_3",
+                    "shipping_policy_4",
+                    "return_policy_2"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 0.3333333333333333
+            },
+            {
+                "id": "eval_016",
+                "question": "How many days do I have to return a product, and how long will my refund take after apporval?",
+                "category": "multi_chunk",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "return_policy_1",
+                    "refund_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_1",
+                    "refund_policy_1",
+                    "refund_policy_2"
+                ],
+                "precision": 0.6666666666666666,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_017",
+                "question": "Does my product need to be unused and in its original packaging, and do I need to present a receipt?",
+                "category": "multi_chunk",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "return_policy_2",
+                    "return_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_2",
+                    "return_policy_4",
+                    "return_policy_1"
+                ],
+                "precision": 0.6666666666666666,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_018",
+                "question": "What are the differences in delivery times between standard and express shipping?",
+                "category": "multi_chunk",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "shipping_policy_1",
+                    "shipping_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_2",
+                    "shipping_policy_1",
+                    "shipping_policy_3"
+                ],
+                "precision": 0.6666666666666666,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_020",
+                "question": "My order costs exactly $100. Do I qualify for free standard shipping?",
+                "category": "boundary",
+                "top_k": 3,
+                "expected_chunk_ids": [
+                    "shipping_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_3",
+                    "refund_policy_3",
+                    "shipping_policy_4"
+                ],
+                "precision": 0.3333333333333333,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            }
+        ]
+    },
+    {
+        "embedding_strategy": "contextual",
+        "summary": {
+            "top_k": 5,
+            "evaluated_cases": 16,
+            "mean_precision": 0.2625,
+            "mean_recall": 1.0,
+            "hit_rate": 1,
+            "mrr": 0.9083333333333333
+        },
+        "details": [
+            {
+                "id": "eval_001",
+                "question": "What are the details on refunds?",
+                "category": "multi_chunk",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "refund_policy_1",
+                    "refund_policy_2",
+                    "refund_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_2",
+                    "refund_policy_1",
+                    "refund_policy_3",
+                    "return_policy_4",
+                    "return_policy_1"
+                ],
+                "precision": 0.6,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_002",
+                "question": "I would like to provide a new bank account to receive the refund amount. Is this allowed?",
+                "category": "paraphrased",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "refund_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_2",
+                    "return_policy_4",
+                    "refund_policy_3",
+                    "refund_policy_1",
+                    "return_policy_3"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_003",
+                "question": "How long does standard delivery take?",
+                "category": "direct",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "shipping_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_1",
+                    "shipping_policy_2",
+                    "return_policy_1",
+                    "refund_policy_1",
+                    "shipping_policy_3"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_004",
+                "question": "When will I get my money back?",
+                "category": "paraphrased",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "refund_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_1",
+                    "return_policy_1",
+                    "refund_policy_2",
+                    "refund_policy_3",
+                    "return_policy_4"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_006",
+                "question": "It has been exactly 30 days since my item was delivered. Is it too late to return it?",
+                "category": "boundary",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "return_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_1",
+                    "shipping_policy_1",
+                    "shipping_policy_2",
+                    "refund_policy_1",
+                    "refund_policy_3"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_009",
+                "question": "I have received an incorrect item. Am I eligible for a refund of the original shipping fees?",
+                "category": "boundary",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "refund_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_3",
+                    "refund_policy_2",
+                    "shipping_policy_3",
+                    "refund_policy_1",
+                    "return_policy_4"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_010",
+                "question": "I purchased a customised item for my partner, but our relationship has ended. Can I return the item for a refund under these cirumstances?",
+                "category": "boundary",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "return_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_2",
+                    "return_policy_1",
+                    "refund_policy_3",
+                    "refund_policy_1",
+                    "return_policy_3"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 0.2
+            },
+            {
+                "id": "eval_011",
+                "question": "Is international shipping available",
+                "category": "direct",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "shipping_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_4",
+                    "shipping_policy_3",
+                    "shipping_policy_2",
+                    "shipping_policy_1",
+                    "refund_policy_3"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_012",
+                "question": "How long does express delivery take?",
+                "category": "direct",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "shipping_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_2",
+                    "shipping_policy_1",
+                    "return_policy_1",
+                    "refund_policy_1",
+                    "shipping_policy_4"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_013",
+                "question": "Do customers need to provide proof of purchase when returning a product?",
+                "category": "direct",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "return_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_4",
+                    "return_policy_2",
+                    "return_policy_1",
+                    "return_policy_3",
+                    "refund_policy_3"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_014",
+                "question": "I live outside the country. Can you send my order to me?",
+                "category": "paraphrased",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "shipping_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_4",
+                    "shipping_policy_3",
+                    "shipping_policy_1",
+                    "shipping_policy_2",
+                    "return_policy_1"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_015",
+                "question": "I've thrown away the box my item came in. Can I still send it back?",
+                "category": "paraphrased",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "return_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "refund_policy_3",
+                    "shipping_policy_4",
+                    "return_policy_2",
+                    "return_policy_1",
+                    "refund_policy_2"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 0.3333333333333333
+            },
+            {
+                "id": "eval_016",
+                "question": "How many days do I have to return a product, and how long will my refund take after apporval?",
+                "category": "multi_chunk",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "return_policy_1",
+                    "refund_policy_1"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_1",
+                    "refund_policy_1",
+                    "refund_policy_2",
+                    "return_policy_3",
+                    "return_policy_2"
+                ],
+                "precision": 0.4,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_017",
+                "question": "Does my product need to be unused and in its original packaging, and do I need to present a receipt?",
+                "category": "multi_chunk",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "return_policy_2",
+                    "return_policy_4"
+                ],
+                "retrieved_chunk_ids": [
+                    "return_policy_2",
+                    "return_policy_4",
+                    "return_policy_1",
+                    "return_policy_3",
+                    "refund_policy_3"
+                ],
+                "precision": 0.4,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_018",
+                "question": "What are the differences in delivery times between standard and express shipping?",
+                "category": "multi_chunk",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "shipping_policy_1",
+                    "shipping_policy_2"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_2",
+                    "shipping_policy_1",
+                    "shipping_policy_3",
+                    "return_policy_1",
+                    "shipping_policy_4"
+                ],
+                "precision": 0.4,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            },
+            {
+                "id": "eval_020",
+                "question": "My order costs exactly $100. Do I qualify for free standard shipping?",
+                "category": "boundary",
+                "top_k": 5,
+                "expected_chunk_ids": [
+                    "shipping_policy_3"
+                ],
+                "retrieved_chunk_ids": [
+                    "shipping_policy_3",
+                    "refund_policy_3",
+                    "shipping_policy_4",
+                    "shipping_policy_1",
+                    "shipping_policy_2"
+                ],
+                "precision": 0.2,
+                "recall": 1.0,
+                "hit": 1,
+                "reciprocal_rank": 1.0
+            }
+        ]
+    }
+]

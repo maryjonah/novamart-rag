@@ -1,0 +1,199 @@
+[
+    {
+        "id": "eval_001",
+        "question": "What are the details on refunds?",
+        "expected_chunk_ids": [
+            "refund_policy_1",
+            "refund_policy_2",
+            "refund_policy_3"
+        ],
+        "expected_answer": "Refunds are processed within 5 to 7 business days after apporval and issued to the original payment method. Shipping fees are non-refundable unless NovaMart delivered an incorrect or damaged product.",
+        "answerable": true,
+        "category": "multi_chunk"
+    },
+    {
+        "id": "eval_002",
+        "question": "I would like to provide a new bank account to receive the refund amount. Is this allowed?",
+        "expected_chunk_ids": [
+            "refund_policy_2"
+        ],
+        "expected_answer": "No. Refunds are issued to the original payment method, not a newly provided bank account.",
+        "answerable": true,
+        "category": "paraphrased"
+    },
+    {
+        "id": "eval_003",
+        "question": "How long does standard delivery take?",
+        "expected_chunk_ids": [
+            "shipping_policy_1"
+        ],
+        "expected_answer": "Standard delivery takes 3 to 5 business days.",
+        "answerable": true,
+        "category": "direct"
+    },
+    {
+        "id": "eval_004",
+        "question": "When will I get my money back?",
+        "expected_chunk_ids": [
+            "refund_policy_1"
+        ],
+        "expected_answer": "Refunds are processed within 5 to 7 business days after approval.",
+        "answerable": true,
+        "category": "paraphrased"
+    },
+    {
+        "id": "eval_005",
+        "question": "Where is your headquarters?",
+        "expected_chunk_ids": [],
+        "expected_answer": "I don't have enough information to answer this question.",
+        "answerable": false,
+        "category": "unanswerable"
+    },
+    {
+        "id": "eval_006",
+        "question": "It has been exactly 30 days since my item was delivered. Is it too late to return it?",
+        "expected_chunk_ids": [
+            "return_policy_1"
+        ],
+        "expected_answer": "No. You are still within NovaMart's 30-day return window.",
+        "answerable": true,
+        "category": "boundary"
+    },
+    {
+        "id": "eval_007",
+        "question": "Can I pay an additional fee to extend my return period?",
+        "expected_chunk_ids": [],
+        "expected_answer": "I don't have enough information to answer this question.",
+        "answerable": false,
+        "category": "unanswerable"
+    },
+    {
+        "id": "eval_008",
+        "question": "Can I track my delivery online?",
+        "expected_chunk_ids": [],
+        "expected_answer": "I don't have enough information to answer this question.",
+        "answerable": false,
+        "category": "unanswerable"
+    },
+    {
+        "id": "eval_009",
+        "question": "I have received an incorrect item. Am I eligible for a refund of the original shipping fees?",
+        "expected_chunk_ids": [
+            "refund_policy_3"
+        ],
+        "expected_answer": "Yes. Shipping fees are refundable when NovaMart delivers an incorrect or damaged product.",
+        "answerable": true,
+        "category": "boundary"
+    },
+    {
+        "id": "eval_010",
+        "question": "I purchased a customised item for my partner, but our relationship has ended. Can I return the item for a refund under these cirumstances?",
+        "expected_chunk_ids": [
+            "return_policy_3"
+        ],
+        "expected_answer": "No. Personalised products are not eligible for returns.",
+        "answerable": true,
+        "category": "boundary"
+    },
+    {
+        "id": "eval_011",
+        "question": "Is international shipping available",
+        "expected_chunk_ids": [
+            "shipping_policy_4"
+        ],
+        "expected_answer": "No. International shipping is currently unavailable.",
+        "answerable": true,
+        "category": "direct"
+    },
+    {
+        "id": "eval_012",
+        "question": "How long does express delivery take?",
+        "expected_chunk_ids": [
+            "shipping_policy_2"
+        ],
+        "expected_answer": "Express delivery takes 1 to 2 business days.",
+        "answerable": true,
+        "category": "direct"
+    },
+    {
+        "id": "eval_013",
+        "question": "Do customers need to provide proof of purchase when returning a product?",
+        "expected_chunk_ids": [
+            "return_policy_4"
+        ],
+        "expected_answer": "Yes. Customers must provide proof of purchase.",
+        "answerable": true,
+        "category": "direct"
+    },
+    {
+        "id": "eval_014",
+        "question": "I live outside the country. Can you send my order to me?",
+        "expected_chunk_ids": [
+            "shipping_policy_4"
+        ],
+        "expected_answer": "No. International shipping is currently unavailable.",
+        "answerable": true,
+        "category": "paraphrased"
+    },
+    {
+        "id": "eval_015",
+        "question": "I've thrown away the box my item came in. Can I still send it back?",
+        "expected_chunk_ids": [
+            "return_policy_2"
+        ],
+        "expected_answer": "No. Products must be in their original packaging.",
+        "answerable": true,
+        "category": "paraphrased"
+    },
+    {
+        "id": "eval_016",
+        "question": "How many days do I have to return a product, and how long will my refund take after apporval?",
+        "expected_chunk_ids": [
+            "return_policy_1",
+            "refund_policy_1"
+        ],
+        "expected_answer": "Products are to be returned within 30 days of delivery. Refunds are processed within 5 to 7 business days after approval.",
+        "answerable": true,
+        "category": "multi_chunk"
+    },
+    {
+        "id": "eval_017",
+        "question": "Does my product need to be unused and in its original packaging, and do I need to present a receipt?",
+        "expected_chunk_ids": [
+            "return_policy_2",
+            "return_policy_4"
+        ],
+        "expected_answer": "Products must be unused and in their original packaging. Customers must also provide proof of purchase.",
+        "answerable": true,
+        "category": "multi_chunk"
+    },
+    {
+        "id": "eval_018",
+        "question": "What are the differences in delivery times between standard and express shipping?",
+        "expected_chunk_ids": [
+            "shipping_policy_1",
+            "shipping_policy_2"
+        ],
+        "expected_answer": "Standard delivery takes 3 to 5 business days while express is faster between 1 to 2 business days", 
+        "answerable": true,
+        "category": "multi_chunk"
+    },
+    {
+        "id": "eval_019",
+        "question": "What alternative refund arrangements are available if I no longer have access to my original payment method?",
+        "expected_chunk_ids": [],
+        "expected_answer":"I don't have enough information to answer this question.",
+        "answerable": false,
+        "category": "unanswerable"
+    },
+    {
+        "id": "eval_020",
+        "question": "My order costs exactly $100. Do I qualify for free standard shipping?",
+        "expected_chunk_ids": [
+            "shipping_policy_3"
+        ],
+        "expected_answer": "No. Only orders above $100 qualify for free standard shipping.",
+        "answerable": true,
+        "category": "boundary"
+    }
+]

@@ -1,0 +1,739 @@
+[
+    {
+        "id": "eval_001",
+        "question": "What are the details on refunds?",
+        "category": "multi_chunk",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "refund_policy_1",
+            "refund_policy_2",
+            "refund_policy_3"
+        ],
+        "retrieved_chunk_ids": [
+            "refund_policy_2",
+            "refund_policy_1",
+            "refund_policy_3"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "refund_policy_2",
+                "source": "refund_policy.txt",
+                "content": "Refunds are issued to the original payment method.",
+                "score": 0.689597487449646
+            },
+            {
+                "chunk_id": "refund_policy_1",
+                "source": "refund_policy.txt",
+                "content": "Refunds are processed within 5 to 7 business days after approval.",
+                "score": 0.5867965817451477
+            },
+            {
+                "chunk_id": "refund_policy_3",
+                "source": "refund_policy.txt",
+                "content": "Shipping fees are non-refundable unless NovaMart delivered an incorrect or damaged product.",
+                "score": 0.4252261519432068
+            }
+        ],
+        "expected_answer": "Refunds are processed within 5 to 7 business days after apporval and issued to the original payment method. Shipping fees are non-refundable unless NovaMart delivered an incorrect or damaged product.",
+        "generated_answer": "Refunds are issued to the original payment method and are processed within 5 to 7 business days after approval. Shipping fees are non-refundable unless NovaMart delivered an incorrect or damaged product. (refund_policy_1, refund_policy_2, refund_policy_3)"
+    },
+    {
+        "id": "eval_002",
+        "question": "I would like to provide a new bank account to receive the refund amount. Is this allowed?",
+        "category": "paraphrased",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "refund_policy_2"
+        ],
+        "retrieved_chunk_ids": [
+            "refund_policy_2",
+            "return_policy_4",
+            "refund_policy_3"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "refund_policy_2",
+                "source": "refund_policy.txt",
+                "content": "Refunds are issued to the original payment method.",
+                "score": 0.5338318347930908
+            },
+            {
+                "chunk_id": "return_policy_4",
+                "source": "return_policy.txt",
+                "content": "Customers must provide proof of purchase.",
+                "score": 0.42837440967559814
+            },
+            {
+                "chunk_id": "refund_policy_3",
+                "source": "refund_policy.txt",
+                "content": "Shipping fees are non-refundable unless NovaMart delivered an incorrect or damaged product.",
+                "score": 0.39945316314697266
+            }
+        ],
+        "expected_answer": "No. Refunds are issued to the original payment method, not a newly provided bank account.",
+        "generated_answer": "Refunds are issued to the original payment method, so providing a new bank account to receive the refund is not allowed. [refund_policy_2]"
+    },
+    {
+        "id": "eval_003",
+        "question": "How long does standard delivery take?",
+        "category": "direct",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "shipping_policy_1"
+        ],
+        "retrieved_chunk_ids": [
+            "shipping_policy_1",
+            "shipping_policy_2",
+            "return_policy_1"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "shipping_policy_1",
+                "source": "shipping_policy.txt",
+                "content": "Standard delivery takes 3 to 5 business days.",
+                "score": 0.7634475231170654
+            },
+            {
+                "chunk_id": "shipping_policy_2",
+                "source": "shipping_policy.txt",
+                "content": "Express delivery takes 1 to 2 business days.",
+                "score": 0.6101316213607788
+            },
+            {
+                "chunk_id": "return_policy_1",
+                "source": "return_policy.txt",
+                "content": "NovaMart accepts product returns within 30 days of delivery.",
+                "score": 0.4526185095310211
+            }
+        ],
+        "expected_answer": "Standard delivery takes 3 to 5 business days.",
+        "generated_answer": "Standard delivery takes 3 to 5 business days. [shipping_policy_1]"
+    },
+    {
+        "id": "eval_004",
+        "question": "When will I get my money back?",
+        "category": "paraphrased",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "refund_policy_1"
+        ],
+        "retrieved_chunk_ids": [
+            "refund_policy_1",
+            "return_policy_1",
+            "refund_policy_2"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "refund_policy_1",
+                "source": "refund_policy.txt",
+                "content": "Refunds are processed within 5 to 7 business days after approval.",
+                "score": 0.4822074770927429
+            },
+            {
+                "chunk_id": "return_policy_1",
+                "source": "return_policy.txt",
+                "content": "NovaMart accepts product returns within 30 days of delivery.",
+                "score": 0.4175412058830261
+            },
+            {
+                "chunk_id": "refund_policy_2",
+                "source": "refund_policy.txt",
+                "content": "Refunds are issued to the original payment method.",
+                "score": 0.40052586793899536
+            }
+        ],
+        "expected_answer": "Refunds are processed within 5 to 7 business days after approval.",
+        "generated_answer": "You will get your money back within 5 to 7 business days after your refund is approved. Refunds are issued to the original payment method. [refund_policy_1] [refund_policy_2]"
+    },
+    {
+        "id": "eval_005",
+        "question": "Where is your headquarters?",
+        "category": "unanswerable",
+        "answerable": false,
+        "top_k": 3,
+        "expected_chunk_ids": [],
+        "retrieved_chunk_ids": [
+            "shipping_policy_4",
+            "return_policy_1",
+            "shipping_policy_2"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "shipping_policy_4",
+                "source": "shipping_policy.txt",
+                "content": "International shipping is currently unavailable.",
+                "score": 0.18043947219848633
+            },
+            {
+                "chunk_id": "return_policy_1",
+                "source": "return_policy.txt",
+                "content": "NovaMart accepts product returns within 30 days of delivery.",
+                "score": 0.11353085935115814
+            },
+            {
+                "chunk_id": "shipping_policy_2",
+                "source": "shipping_policy.txt",
+                "content": "Express delivery takes 1 to 2 business days.",
+                "score": 0.09784295409917831
+            }
+        ],
+        "expected_answer": "I don't have enough information to answer this question.",
+        "generated_answer": "I don't have enough information to answer this question."
+    },
+    {
+        "id": "eval_006",
+        "question": "It has been exactly 30 days since my item was delivered. Is it too late to return it?",
+        "category": "boundary",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "return_policy_1"
+        ],
+        "retrieved_chunk_ids": [
+            "return_policy_1",
+            "shipping_policy_1",
+            "shipping_policy_2"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "return_policy_1",
+                "source": "return_policy.txt",
+                "content": "NovaMart accepts product returns within 30 days of delivery.",
+                "score": 0.5998286008834839
+            },
+            {
+                "chunk_id": "shipping_policy_1",
+                "source": "shipping_policy.txt",
+                "content": "Standard delivery takes 3 to 5 business days.",
+                "score": 0.43318474292755127
+            },
+            {
+                "chunk_id": "shipping_policy_2",
+                "source": "shipping_policy.txt",
+                "content": "Express delivery takes 1 to 2 business days.",
+                "score": 0.37814658880233765
+            }
+        ],
+        "expected_answer": "No. You are still within NovaMart's 30-day return window.",
+        "generated_answer": "No, it is not too late to return your item. NovaMart accepts product returns within 30 days of delivery [return_policy_1]."
+    },
+    {
+        "id": "eval_007",
+        "question": "Can I pay an additional fee to extend my return period?",
+        "category": "unanswerable",
+        "answerable": false,
+        "top_k": 3,
+        "expected_chunk_ids": [],
+        "retrieved_chunk_ids": [
+            "refund_policy_2",
+            "refund_policy_3",
+            "return_policy_4"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "refund_policy_2",
+                "source": "refund_policy.txt",
+                "content": "Refunds are issued to the original payment method.",
+                "score": 0.3973187208175659
+            },
+            {
+                "chunk_id": "refund_policy_3",
+                "source": "refund_policy.txt",
+                "content": "Shipping fees are non-refundable unless NovaMart delivered an incorrect or damaged product.",
+                "score": 0.3539702892303467
+            },
+            {
+                "chunk_id": "return_policy_4",
+                "source": "return_policy.txt",
+                "content": "Customers must provide proof of purchase.",
+                "score": 0.28794586658477783
+            }
+        ],
+        "expected_answer": "I don't have enough information to answer this question.",
+        "generated_answer": "I don't have enough information to answer this question."
+    },
+    {
+        "id": "eval_008",
+        "question": "Can I track my delivery online?",
+        "category": "unanswerable",
+        "answerable": false,
+        "top_k": 3,
+        "expected_chunk_ids": [],
+        "retrieved_chunk_ids": [
+            "shipping_policy_2",
+            "shipping_policy_4",
+            "shipping_policy_1"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "shipping_policy_2",
+                "source": "shipping_policy.txt",
+                "content": "Express delivery takes 1 to 2 business days.",
+                "score": 0.35529929399490356
+            },
+            {
+                "chunk_id": "shipping_policy_4",
+                "source": "shipping_policy.txt",
+                "content": "International shipping is currently unavailable.",
+                "score": 0.3334394097328186
+            },
+            {
+                "chunk_id": "shipping_policy_1",
+                "source": "shipping_policy.txt",
+                "content": "Standard delivery takes 3 to 5 business days.",
+                "score": 0.3226783573627472
+            }
+        ],
+        "expected_answer": "I don't have enough information to answer this question.",
+        "generated_answer": "I don't have enough information to answer this question."
+    },
+    {
+        "id": "eval_009",
+        "question": "I have received an incorrect item. Am I eligible for a refund of the original shipping fees?",
+        "category": "boundary",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "refund_policy_3"
+        ],
+        "retrieved_chunk_ids": [
+            "refund_policy_3",
+            "refund_policy_2",
+            "shipping_policy_3"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "refund_policy_3",
+                "source": "refund_policy.txt",
+                "content": "Shipping fees are non-refundable unless NovaMart delivered an incorrect or damaged product.",
+                "score": 0.7111940383911133
+            },
+            {
+                "chunk_id": "refund_policy_2",
+                "source": "refund_policy.txt",
+                "content": "Refunds are issued to the original payment method.",
+                "score": 0.5708138942718506
+            },
+            {
+                "chunk_id": "shipping_policy_3",
+                "source": "shipping_policy.txt",
+                "content": "Orders above $100 qualify for free standard shipping.",
+                "score": 0.4502656161785126
+            }
+        ],
+        "expected_answer": "Yes. Shipping fees are refundable when NovaMart delivers an incorrect or damaged product.",
+        "generated_answer": "Yes, you are eligible for a refund of the original shipping fees because NovaMart refunds shipping fees if they delivered an incorrect product. [refund_policy_3]"
+    },
+    {
+        "id": "eval_010",
+        "question": "I purchased a customised item for my partner, but our relationship has ended. Can I return the item for a refund under these cirumstances?",
+        "category": "boundary",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "return_policy_3"
+        ],
+        "retrieved_chunk_ids": [
+            "refund_policy_2",
+            "return_policy_1",
+            "refund_policy_3"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "refund_policy_2",
+                "source": "refund_policy.txt",
+                "content": "Refunds are issued to the original payment method.",
+                "score": 0.5013777017593384
+            },
+            {
+                "chunk_id": "return_policy_1",
+                "source": "return_policy.txt",
+                "content": "NovaMart accepts product returns within 30 days of delivery.",
+                "score": 0.4590108394622803
+            },
+            {
+                "chunk_id": "refund_policy_3",
+                "source": "refund_policy.txt",
+                "content": "Shipping fees are non-refundable unless NovaMart delivered an incorrect or damaged product.",
+                "score": 0.4458938241004944
+            }
+        ],
+        "expected_answer": "No. Personalised products are not eligible for returns.",
+        "generated_answer": "I don't have enough information to answer this question."
+    },
+    {
+        "id": "eval_011",
+        "question": "Is international shipping available",
+        "category": "direct",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "shipping_policy_4"
+        ],
+        "retrieved_chunk_ids": [
+            "shipping_policy_4",
+            "shipping_policy_3",
+            "shipping_policy_2"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "shipping_policy_4",
+                "source": "shipping_policy.txt",
+                "content": "International shipping is currently unavailable.",
+                "score": 0.7445982694625854
+            },
+            {
+                "chunk_id": "shipping_policy_3",
+                "source": "shipping_policy.txt",
+                "content": "Orders above $100 qualify for free standard shipping.",
+                "score": 0.410062313079834
+            },
+            {
+                "chunk_id": "shipping_policy_2",
+                "source": "shipping_policy.txt",
+                "content": "Express delivery takes 1 to 2 business days.",
+                "score": 0.35798710584640503
+            }
+        ],
+        "expected_answer": "No. International shipping is currently unavailable.",
+        "generated_answer": "International shipping is currently unavailable. [shipping_policy_4]"
+    },
+    {
+        "id": "eval_012",
+        "question": "How long does express delivery take?",
+        "category": "direct",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "shipping_policy_2"
+        ],
+        "retrieved_chunk_ids": [
+            "shipping_policy_2",
+            "shipping_policy_1",
+            "return_policy_1"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "shipping_policy_2",
+                "source": "shipping_policy.txt",
+                "content": "Express delivery takes 1 to 2 business days.",
+                "score": 0.7935690879821777
+            },
+            {
+                "chunk_id": "shipping_policy_1",
+                "source": "shipping_policy.txt",
+                "content": "Standard delivery takes 3 to 5 business days.",
+                "score": 0.6536442041397095
+            },
+            {
+                "chunk_id": "return_policy_1",
+                "source": "return_policy.txt",
+                "content": "NovaMart accepts product returns within 30 days of delivery.",
+                "score": 0.40157660841941833
+            }
+        ],
+        "expected_answer": "Express delivery takes 1 to 2 business days.",
+        "generated_answer": "Express delivery takes 1 to 2 business days. [shipping_policy_2]"
+    },
+    {
+        "id": "eval_013",
+        "question": "Do customers need to provide proof of purchase when returning a product?",
+        "category": "direct",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "return_policy_4"
+        ],
+        "retrieved_chunk_ids": [
+            "return_policy_4",
+            "return_policy_2",
+            "return_policy_1"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "return_policy_4",
+                "source": "return_policy.txt",
+                "content": "Customers must provide proof of purchase.",
+                "score": 0.7821495532989502
+            },
+            {
+                "chunk_id": "return_policy_2",
+                "source": "return_policy.txt",
+                "content": "Products must be unused and in their original packaging.",
+                "score": 0.45556262135505676
+            },
+            {
+                "chunk_id": "return_policy_1",
+                "source": "return_policy.txt",
+                "content": "NovaMart accepts product returns within 30 days of delivery.",
+                "score": 0.44690337777137756
+            }
+        ],
+        "expected_answer": "Yes. Customers must provide proof of purchase.",
+        "generated_answer": "Yes, customers must provide proof of purchase when returning a product. [return_policy_4]"
+    },
+    {
+        "id": "eval_014",
+        "question": "I live outside the country. Can you send my order to me?",
+        "category": "paraphrased",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "shipping_policy_4"
+        ],
+        "retrieved_chunk_ids": [
+            "shipping_policy_4",
+            "shipping_policy_3",
+            "shipping_policy_1"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "shipping_policy_4",
+                "source": "shipping_policy.txt",
+                "content": "International shipping is currently unavailable.",
+                "score": 0.4859740138053894
+            },
+            {
+                "chunk_id": "shipping_policy_3",
+                "source": "shipping_policy.txt",
+                "content": "Orders above $100 qualify for free standard shipping.",
+                "score": 0.3559609055519104
+            },
+            {
+                "chunk_id": "shipping_policy_1",
+                "source": "shipping_policy.txt",
+                "content": "Standard delivery takes 3 to 5 business days.",
+                "score": 0.2597407102584839
+            }
+        ],
+        "expected_answer": "No. International shipping is currently unavailable.",
+        "generated_answer": "International shipping is currently unavailable. [shipping_policy_4]"
+    },
+    {
+        "id": "eval_015",
+        "question": "I've thrown away the box my item came in. Can I still send it back?",
+        "category": "paraphrased",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "return_policy_2"
+        ],
+        "retrieved_chunk_ids": [
+            "refund_policy_3",
+            "shipping_policy_4",
+            "return_policy_2"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "refund_policy_3",
+                "source": "refund_policy.txt",
+                "content": "Shipping fees are non-refundable unless NovaMart delivered an incorrect or damaged product.",
+                "score": 0.3668293058872223
+            },
+            {
+                "chunk_id": "shipping_policy_4",
+                "source": "shipping_policy.txt",
+                "content": "International shipping is currently unavailable.",
+                "score": 0.3347139358520508
+            },
+            {
+                "chunk_id": "return_policy_2",
+                "source": "return_policy.txt",
+                "content": "Products must be unused and in their original packaging.",
+                "score": 0.3252159357070923
+            }
+        ],
+        "expected_answer": "No. Products must be in their original packaging.",
+        "generated_answer": "No, you cannot send it back because products must be unused and in their original packaging to be eligible for return. [return_policy_2]"
+    },
+    {
+        "id": "eval_016",
+        "question": "How many days do I have to return a product, and how long will my refund take after apporval?",
+        "category": "multi_chunk",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "return_policy_1",
+            "refund_policy_1"
+        ],
+        "retrieved_chunk_ids": [
+            "return_policy_1",
+            "refund_policy_1",
+            "refund_policy_2"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "return_policy_1",
+                "source": "return_policy.txt",
+                "content": "NovaMart accepts product returns within 30 days of delivery.",
+                "score": 0.6185774207115173
+            },
+            {
+                "chunk_id": "refund_policy_1",
+                "source": "refund_policy.txt",
+                "content": "Refunds are processed within 5 to 7 business days after approval.",
+                "score": 0.5742919445037842
+            },
+            {
+                "chunk_id": "refund_policy_2",
+                "source": "refund_policy.txt",
+                "content": "Refunds are issued to the original payment method.",
+                "score": 0.3911370635032654
+            }
+        ],
+        "expected_answer": "Products are to be returned within 30 days of delivery. Refunds are processed within 5 to 7 business days after approval.",
+        "generated_answer": "You have 30 days from the delivery date to return a product. After refund approval, it will take 5 to 7 business days for the refund to be processed. (return_policy_1, refund_policy_1)"
+    },
+    {
+        "id": "eval_017",
+        "question": "Does my product need to be unused and in its original packaging, and do I need to present a receipt?",
+        "category": "multi_chunk",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "return_policy_2",
+            "return_policy_4"
+        ],
+        "retrieved_chunk_ids": [
+            "return_policy_2",
+            "return_policy_4",
+            "return_policy_1"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "return_policy_2",
+                "source": "return_policy.txt",
+                "content": "Products must be unused and in their original packaging.",
+                "score": 0.4973134994506836
+            },
+            {
+                "chunk_id": "return_policy_4",
+                "source": "return_policy.txt",
+                "content": "Customers must provide proof of purchase.",
+                "score": 0.39680635929107666
+            },
+            {
+                "chunk_id": "return_policy_1",
+                "source": "return_policy.txt",
+                "content": "NovaMart accepts product returns within 30 days of delivery.",
+                "score": 0.2325354367494583
+            }
+        ],
+        "expected_answer": "Products must be unused and in their original packaging. Customers must also provide proof of purchase.",
+        "generated_answer": "Yes, your product needs to be unused and in its original packaging, and you need to provide proof of purchase. This is stated in [return_policy_2] and [return_policy_4]."
+    },
+    {
+        "id": "eval_018",
+        "question": "What are the differences in delivery times between standard and express shipping?",
+        "category": "multi_chunk",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "shipping_policy_1",
+            "shipping_policy_2"
+        ],
+        "retrieved_chunk_ids": [
+            "shipping_policy_2",
+            "shipping_policy_1",
+            "shipping_policy_3"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "shipping_policy_2",
+                "source": "shipping_policy.txt",
+                "content": "Express delivery takes 1 to 2 business days.",
+                "score": 0.6281887292861938
+            },
+            {
+                "chunk_id": "shipping_policy_1",
+                "source": "shipping_policy.txt",
+                "content": "Standard delivery takes 3 to 5 business days.",
+                "score": 0.5785761475563049
+            },
+            {
+                "chunk_id": "shipping_policy_3",
+                "source": "shipping_policy.txt",
+                "content": "Orders above $100 qualify for free standard shipping.",
+                "score": 0.31445491313934326
+            }
+        ],
+        "expected_answer": "Standard delivery takes 3 to 5 business days while express is faster between 1 to 2 business days",
+        "generated_answer": "Standard delivery takes 3 to 5 business days, while express delivery takes 1 to 2 business days [shipping_policy_1][shipping_policy_2]."
+    },
+    {
+        "id": "eval_019",
+        "question": "What alternative refund arrangements are available if I no longer have access to my original payment method?",
+        "category": "unanswerable",
+        "answerable": false,
+        "top_k": 3,
+        "expected_chunk_ids": [],
+        "retrieved_chunk_ids": [
+            "refund_policy_2",
+            "refund_policy_1",
+            "refund_policy_3"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "refund_policy_2",
+                "source": "refund_policy.txt",
+                "content": "Refunds are issued to the original payment method.",
+                "score": 0.6823397278785706
+            },
+            {
+                "chunk_id": "refund_policy_1",
+                "source": "refund_policy.txt",
+                "content": "Refunds are processed within 5 to 7 business days after approval.",
+                "score": 0.4596465229988098
+            },
+            {
+                "chunk_id": "refund_policy_3",
+                "source": "refund_policy.txt",
+                "content": "Shipping fees are non-refundable unless NovaMart delivered an incorrect or damaged product.",
+                "score": 0.42604291439056396
+            }
+        ],
+        "expected_answer": "I don't have enough information to answer this question.",
+        "generated_answer": "I don't have enough information to answer this question."
+    },
+    {
+        "id": "eval_020",
+        "question": "My order costs exactly $100. Do I qualify for free standard shipping?",
+        "category": "boundary",
+        "answerable": true,
+        "top_k": 3,
+        "expected_chunk_ids": [
+            "shipping_policy_3"
+        ],
+        "retrieved_chunk_ids": [
+            "shipping_policy_3",
+            "refund_policy_3",
+            "shipping_policy_4"
+        ],
+        "retrieved_chunks": [
+            {
+                "chunk_id": "shipping_policy_3",
+                "source": "shipping_policy.txt",
+                "content": "Orders above $100 qualify for free standard shipping.",
+                "score": 0.845637321472168
+            },
+            {
+                "chunk_id": "refund_policy_3",
+                "source": "refund_policy.txt",
+                "content": "Shipping fees are non-refundable unless NovaMart delivered an incorrect or damaged product.",
+                "score": 0.4398467242717743
+            },
+            {
+                "chunk_id": "shipping_policy_4",
+                "source": "shipping_policy.txt",
+                "content": "International shipping is currently unavailable.",
+                "score": 0.36753079295158386
+            }
+        ],
+        "expected_answer": "No. Only orders above $100 qualify for free standard shipping.",
+        "generated_answer": "I don't have enough information to answer this question. The context states that orders above $100 qualify for free standard shipping, but it does not specify whether an order costing exactly $100 qualifies or not ([shipping_policy_3])."
+    }
+]
